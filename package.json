@@ -6,16 +6,50 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "test-setup": "node scripts/testSetup.js",
+    "setup-test-data": "node scripts/setupTestData.js",
+    "setup-production": "node scripts/setupProduction.js",
+    "setup-secure": "node scripts/setupSecure.js",
+    "build:android": "eas build --platform android --profile production",
+    "build:android-preview": "eas build --platform android --profile preview"
   },
   "dependencies": {
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "dotenv": "^17.2.1",
     "expo": "~53.0.20",
+    "expo-camera": "~16.1.11",
     "expo-status-bar": "~2.2.3",
+    "firebase": "^12.1.0",
     "react": "19.0.0",
-    "react-native": "0.79.5"
+    "react-native": "0.79.5",
+    "react-dom": "19.0.0",
+    "react-native-web": "^0.20.0",
+    "@expo/metro-runtime": "~5.0.4"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0"
   },
-  "private": true
+  "expo": {
+    "doctor": {
+      "reactNativeDirectoryCheck": {
+        "exclude": [
+          "dotenv",
+          "firebase"
+        ],
+        "listUnknownPackages": false
+      }
+    }
+  },
+  "private": true,
+  "keywords": [
+    "react-native",
+    "expo",
+    "qr-code",
+    "attendance",
+    "firebase",
+    "offline"
+  ],
+  "author": "QR Attendance Team",
+  "description": "A React Native mobile app for QR-based student attendance tracking at school gates with offline capabilities."
 }

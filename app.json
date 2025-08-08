@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "bgfc-qr-attendance",
+    "name": "QR Attendance Tracker",
     "slug": "bgfc-qr-attendance",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -13,17 +13,33 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bgfc.qrattendance"
     },
     "android": {
+      "package": "com.bgfc.qrattendance",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e5fd5c73-e24e-4078-bc8e-4e621e79a8cd"
+      }
+    },
+    "plugins": [
+      "expo-camera"
+    ]
   }
 }

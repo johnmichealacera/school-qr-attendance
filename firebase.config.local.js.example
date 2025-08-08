@@ -1,0 +1,18 @@
+// Firebase Local Configuration Template
+// 
+// 1. Copy this file to firebase.config.local.js
+// 2. Replace the placeholder values with your actual Firebase config
+// 3. This file is already in .gitignore and won't be pushed to GitHub
+//
+// IMPORTANT: Never commit your actual Firebase credentials to version control!
+
+const firebaseConfig = {
+  apiKey: "your-actual-api-key-here",
+  authDomain: "your-project-id.firebaseapp.com",
+  projectId: "your-project-id",
+  storageBucket: "your-project-id.appspot.com",
+  messagingSenderId: "your-messaging-sender-id",
+  appId: "your-app-id"
+};
+
+export default firebaseConfig;
